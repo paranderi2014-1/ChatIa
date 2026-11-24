@@ -1,0 +1,6 @@
+{
+  "name": "LexIAPY Chat",
+  "description": "Asistente jurídico académico con IA para la legislación, jurisprudencia y sedes judiciales del Paraguay.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
